@@ -9,4 +9,6 @@
 We can use this plugin to search our wiki:
 https://github.com/linyows/github-wiki-search
 
-[Página 1: Code to Search](https://github.com/diogofraga/TESTE/wiki/Code-To-Search)
+***
+
+***
