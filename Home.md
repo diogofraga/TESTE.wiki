@@ -1,4 +1,4 @@
-https://github.com/diogofraga/TESTE/blob/master/alertlogo.jpg
+![AlertLogo](https://github.com/diogofraga/TESTE/blob/master/alertlogo.jpg)
 # Alert Support Managing Content
 
 > Workflow at Alert - Simplyfied
