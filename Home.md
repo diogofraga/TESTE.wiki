@@ -4,6 +4,9 @@
 
     [root@VMNAGIOS ~]# cd /var/www/html/reciever/
     [root@VMNAGIOS reciever]# tail -f log.txt | grep AO_GIRA 
-    this is a code block?
+    Example of a Code Block.
 
-[Code To Search](https://github.com/diogofraga/TESTE/wiki/Code-To-Search)
+We can use this plugin to search our wiki:
+https://github.com/linyows/github-wiki-search
+
+[Página 1: Code to Search](https://github.com/diogofraga/TESTE/wiki/Code-To-Search)
