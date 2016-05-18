@@ -1,14 +1,6 @@
-Welcome to the test wiki!
-Here you will see me trying to use this as a worflow tool.
-wish me luck.
+# Alert Support Managing Content
 
-# This is a header
-## This is a smaller header
-### This is the smallest header
->this is an atempt at a blockquote
-
-*1. List type?
-2. This works too?
+> Workflow at Alert - Simplyfied
 
     [root@VMNAGIOS ~]# cd /var/www/html/reciever/
     [root@VMNAGIOS reciever]# tail -f log.txt | grep AO_GIRA 
