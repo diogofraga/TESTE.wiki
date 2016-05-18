@@ -14,3 +14,4 @@ wish me luck.
     [root@VMNAGIOS reciever]# tail -f log.txt | grep AO_GIRA 
     this is a code block?
 
+[Code To Search](https://github.com/diogofraga/TESTE/wiki/Code-To-Search)
